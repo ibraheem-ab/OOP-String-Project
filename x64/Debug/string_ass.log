@@ -1,0 +1,3 @@
+﻿  string_ass.cpp
+C:\Users\asus\source\repos\string_ass\string_ass\string_ass.cpp(23,23): warning C4838: conversion from 'const int' to 'char' requires a narrowing conversion
+  string_ass.vcxproj -> C:\Users\asus\source\repos\string_ass\x64\Debug\string_ass.exe
